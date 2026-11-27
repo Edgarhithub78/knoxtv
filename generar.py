@@ -46,6 +46,6 @@ with open(os.path.join(ZIPS_DIR, "addons.xml.md5"), "w", encoding="utf-8") as f:
 
 shutil.copy(os.path.join(ZIPS_DIR, "repository.knoxtv", "repository.knoxtv-1.0.0.zip"), ".")
 with open("index.html", "w", encoding="utf-8") as f:
-    f.write('<a href="repository.knoxtv-1.0.0.zip">repository.knoxtv-1.0.0.zip</a>\n')
+    f.write('<a href="repository.knoxtv-1.0.1.zip">repository.knoxtv-1.0.0.zip</a>\n')
 
 print("¡KNOXTV LISTO!")
