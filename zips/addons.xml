@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="repository.knoxtv" name="Repositorio KnoxTV" version="1.0.0" provider-name="Edgarhithub78">
+<addon id="repository.knoxtv" name="Repositorio KnoxTV" version="1.0.1" provider-name="Edgarhithub78">
     <extension point="xbmc.addon.repository" name="Repositorio KnoxTV">
         <dir>
-            <info compressed="false">https://githubusercontent.com</info>
-            <checksum>https://githubusercontent.com.md5</checksum>
-            <datadir zip="true">https://githubusercontent.com</datadir>
+            <info compressed="false">https://raw.githubusercontent.com/Edgarhithub78/knoxtv/main/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Edgarhithub78/knoxtv/main/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Edgarhithub78/knoxtv/main/zips/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
